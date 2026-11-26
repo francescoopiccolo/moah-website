@@ -5,7 +5,11 @@ Static site and installers for [MoAH](https://github.com/francescoopiccolo/MoAH)
 This repository is separate from the agent source. GitHub Pages publishes the
 root of `main`; `.nojekyll` preserves the static HTML without a build step.
 
-The bundled Manrope and Barlow Condensed web fonts are licensed under the SIL
+The homepage is a single page with sections for how MoAH loads tools, the
+benchmark, and installation. The former architecture and benchmark URLs
+redirect to their sections on the homepage.
+
+The bundled Manrope, Fraunces, and Barlow Condensed web fonts are licensed under the SIL
 Open Font License 1.1. Their copyright notices and full licenses are published
 in [`assets/licenses/`](assets/licenses/README.txt).
 The repository's [MIT license](LICENSE) covers the original website code; the

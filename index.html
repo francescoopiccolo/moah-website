@@ -3,91 +3,139 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="MOAH dynamically routes and loads tools into an agent's context only when they're needed.">
-  <title>MOAH — More tools. Less context.</title>
+  <meta name="theme-color" content="#fcf6e9">
+  <meta name="description" content="MoAH is an open-source coding harness that keeps a full tool library available and loads the tools your model needs on demand.">
+  <title>MoAH — More tools. Less context.</title>
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="styles.css?v=ab5ec9f4a372">
-  <script src="script.js?v=ad188e72ef00" defer></script>
+  <link rel="preload" href="assets/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=hero-wide-copy-2">
+  <script src="script.js?v=install-methods" defer></script>
 </head>
-<body>
+<body id="top">
   <!--
-  THESIS: MOAH is industrial tool logistics for an agent; the interface refuses generic SaaS cards and makes selection visible at hero scale.
-  OWN-WORLD: Cool paper, near-black ink, safety-orange signals, hard rules, freight labels, and a single crane illustration.
-  STORY: Understand the promise, copy the install command, see many tools become a small active set, then read the four defining capabilities.
-  FIRST VIEWPORT: Wordmark and three links above an oversized four-word claim, one-line explanation, install strip, and the crane spanning the lower field.
-  FORM: Industrial logistics control sheet, grounded candidate 3; seed cd1e3266.
+  THESIS: The kitchen makes visible how MoAH narrows the tools the model sees.
+  OWN-WORLD: Cream paper, ink, tomato red, and two editorial print illustrations.
+  STORY: A short brief for the model, a kitchen analogy, measured token results, and a command to try it.
+  FIRST VIEWPORT: The claim and install command sit left of the chef and the recipe-holding rat.
+  FORM: Single-page editorial. The approved kitchen direction was fixed before implementation.
   FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
   -->
   <a class="skip-link" href="#content">Skip to content</a>
-  <header class="site-header">
-    <a class="brand" href="./" aria-label="MOAH home"><span aria-hidden="true"></span>MOAH</a>
-    <nav class="nav" aria-label="Primary navigation">
-      <a href="https://github.com/francescoopiccolo/MoAH" target="_blank" rel="noreferrer">GitHub</a>
-      <a href="benchmark/index.html">Benchmark</a>
-      <a href="architecture/index.html">Architecture</a>
+
+  <header class="site-header shell">
+    <a class="brand" href="#top" aria-label="MoAH home">MoAH<span aria-hidden="true">.</span></a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#how-it-works">How it works</a>
+      <a href="#benchmark">Benchmark</a>
+      <a href="https://github.com/francescoopiccolo/MoAH">GitHub</a>
+      <a class="nav-install" href="#install">Install <span aria-hidden="true">↗</span></a>
     </nav>
   </header>
 
   <main id="content">
-    <section class="home-hero" aria-labelledby="hero-title">
+    <section class="hero shell" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <h1 id="hero-title">More tools.<br>Less context.</h1>
-        <p>MOAH dynamically routes and loads tools into an agent’s context only when they’re needed.</p>
+        <h1 id="hero-title"><span>Stop feeding</span> <span>your AI the</span> <em>whole kitchen.</em></h1>
+        <p>Claude Code, Codex, OpenCode. Even a tiny code change can come with a hefty token bill. Part of that bill is everything the model has to read before it touches your code.</p>
+        <p><strong>MoAH is an open-source coding harness that loads tools on demand.</strong> The whole library stays available. Your model gets a smaller set of tools for the job in front of it.</p>
+        <div class="install-block" data-install>
+          <div class="install-methods" role="group" aria-label="Install with" data-install-options hidden>
+            <button type="button" aria-pressed="true" data-method="npm">npm</button>
+            <button type="button" aria-pressed="false" data-method="pnpm">pnpm</button>
+            <button type="button" aria-pressed="false" data-method="bun">Bun</button>
+            <button type="button" aria-pressed="false" data-method="powershell">PowerShell</button>
+            <button type="button" aria-pressed="false" data-method="curl">curl</button>
+          </div>
+          <div class="install-command">
+            <code data-install-code>npm install -g moah-ai</code>
+            <button type="button" class="copy-button" data-copy-button hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span>Copy command</span>
+            </button>
+          </div>
+          <span class="copy-status" data-copy-status role="status"></span>
+        </div>
+        <a class="text-link hero-link" href="#how-it-works">See how it works <span aria-hidden="true">↓</span></a>
       </div>
 
-      <div class="install-block" aria-label="Install MOAH">
-        <div class="install-methods" role="group" aria-label="Installation method" hidden>
-          <button type="button" aria-pressed="true" data-method="npm" data-command="npm install -g moah-ai">npm</button>
-          <button type="button" aria-pressed="false" data-method="pnpm" data-command="pnpm add -g moah-ai@0.1.4">pnpm</button>
-          <button type="button" aria-pressed="false" data-method="Bun" data-command="bun add -g moah-ai">Bun</button>
-          <button type="button" aria-pressed="false" data-method="PowerShell" data-command="irm https://francescoopiccolo.github.io/moah-website/install.ps1 | iex">PowerShell</button>
-          <button type="button" aria-pressed="false" data-method="curl" data-command="curl -fsSL https://francescoopiccolo.github.io/moah-website/install.sh | sh">curl</button>
-        </div>
-        <div class="install-command">
-          <code id="install-code">npm install -g moah-ai</code>
-          <button class="copy-button" type="button" data-copy="npm install -g moah-ai" aria-label="Copy npm install command">
-            <span>COPY</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="11" height="11" rx="1"/><path d="M16 8V5H5v11h3"/></svg>
-          </button>
-        </div>
-        <span class="copy-status" aria-live="polite"></span>
-      </div>
-
-      <figure class="crane-figure">
-        <img src="assets/moah-crane.png" alt="A construction crane lifts the Web tool from a large library of developer tools toward a smaller active set.">
+      <figure class="hero-art">
+        <img src="assets/chef-and-cookbooks.webp" width="896" height="1120" fetchpriority="high" alt="An overwhelmed chef pores over a stack of cookbooks while a small rat in his hat holds up a recipe.">
       </figure>
     </section>
 
-    <section class="definition-section" aria-labelledby="what-title">
-      <div class="section-heading">
-        <h2 id="what-title">What is MOAH?</h2>
-        <p>MOAH is an experimental coding agent harness built around dynamic tool loading.</p>
-        <p>Instead of exposing every available capability on every request, MOAH keeps a larger tool library outside the active context and selects what the agent needs for the task at hand.</p>
+    <section id="how-it-works" class="story" aria-labelledby="story-title">
+      <div class="shell story-layout">
+        <div class="story-copy">
+          <h2 id="story-title">You ordered ragù. <em>Why are you paying for the tiramisù recipe?</em></h2>
+          <p>One order comes in. The chef opens the cookbook on page one. Before he gets to the ragù, he’s read the dessert menu and the instructions for the ice cream machine.</p>
+          <p>Now picture a little rat in the chef’s hat. He flips straight to the ragù, pulls out a pot and a wooden spoon, and sets them on the counter.</p>
+        </div>
+
+        <figure class="story-art">
+          <img src="assets/ragu-recipe.webp" width="1056" height="704" loading="lazy" decoding="async" alt="The rat points to a single recipe beside an orange pot and a wooden spoon.">
+          <figcaption>The chef cooks.<br>The rat decides what goes on the counter.</figcaption>
+        </figure>
+
+        <p class="story-explanation"><strong>That’s MoAH.</strong> It keeps the tool library ready, loads the tools it picks for your request, and shows the model how to use them. When the job changes, MoAH can change what’s on the counter.</p>
+      </div>
+    </section>
+
+    <section id="benchmark" class="benchmark shell" aria-labelledby="benchmark-title">
+      <div class="benchmark-copy">
+        <h2 id="benchmark-title"><em>81% fewer</em> processed tokens than OpenCode.</h2>
+        <p><strong>19 runs each. Same tasks. Same model.</strong></p>
+        <p>MoAH also used <strong>about 60% fewer fresh input tokens</strong> than OpenCode.</p>
+        <a class="text-link" href="https://github.com/francescoopiccolo/MoAH/blob/main/REPORT-PREOPTIMIZATION.md">Read the benchmark <span aria-hidden="true">↗</span></a>
       </div>
 
-      <div class="feature-list">
-        <article>
-          <span class="feature-mark" aria-hidden="true"></span>
-          <h3>Dynamic tool loading</h3>
-          <p>Tools enter the active context only when they’re useful.</p>
-        </article>
-        <article>
-          <span class="feature-mark" aria-hidden="true"></span>
-          <h3>Tool routing</h3>
-          <p>A lightweight router selects capabilities for each task. Choose a chat model or Jev during setup.</p>
-        </article>
-        <article>
-          <span class="feature-mark" aria-hidden="true"></span>
-          <h3>On-demand tool library</h3>
-          <p>Keep more capabilities available without exposing them all at once.</p>
-        </article>
-        <article>
-          <span class="feature-mark" aria-hidden="true"></span>
-          <h3>Open source</h3>
-          <p>Inspect it, benchmark it, change it.</p>
-        </article>
+      <div class="benchmark-results">
+        <table aria-describedby="benchmark-note">
+          <caption class="visually-hidden">Pre-optimization comparison of MoAH and OpenCode</caption>
+          <thead>
+            <tr><th scope="col">Metric</th><th class="highlight" scope="col">MoAH</th><th scope="col">OpenCode</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Fresh input tokens</th><td class="highlight">2,266</td><td>5,726</td></tr>
+            <tr><th scope="row">Processed tokens</th><td class="highlight">6,577</td><td>35,237</td></tr>
+            <tr><th scope="row">Successful runs</th><td class="highlight">17/19</td><td>14/19</td></tr>
+          </tbody>
+        </table>
+        <p id="benchmark-note" class="benchmark-note">Pre-optimization benchmark. Token figures are approximate medians across successful runs.</p>
+      </div>
+    </section>
+
+    <section id="install" class="install-section shell" aria-labelledby="install-title">
+      <div class="install-panel">
+        <h2 id="install-title">Try it on your next task.</h2>
+        <p>Install MoAH, open your project folder, and run <code>moah</code>. On first launch, you’ll choose your model and set up your API credentials.</p>
+        <div class="install-block" data-install>
+          <div class="install-methods" role="group" aria-label="Install with" data-install-options hidden>
+            <button type="button" aria-pressed="true" data-method="npm">npm</button>
+            <button type="button" aria-pressed="false" data-method="pnpm">pnpm</button>
+            <button type="button" aria-pressed="false" data-method="bun">Bun</button>
+            <button type="button" aria-pressed="false" data-method="powershell">PowerShell</button>
+            <button type="button" aria-pressed="false" data-method="curl">curl</button>
+          </div>
+          <div class="install-command">
+            <code data-install-code>npm install -g moah-ai</code>
+            <button type="button" class="copy-button" data-copy-button hidden>
+              <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>
+              <span>Copy command</span>
+            </button>
+          </div>
+          <span class="copy-status" data-copy-status role="status"></span>
+          <p class="install-requirements">Requires Node.js 22.19+ and npm.</p>
+        </div>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer shell">
+    <a class="brand" href="#top" aria-label="MoAH home">MoAH<span aria-hidden="true">.</span></a>
+    <nav aria-label="Footer navigation">
+      <a href="https://github.com/francescoopiccolo/MoAH">GitHub</a>
+      <a href="https://github.com/francescoopiccolo/MoAH/blob/main/README.md#install-and-run">Setup guide</a>
+    </nav>
+  </footer>
 </body>
 </html>

@@ -1,70 +1,82 @@
-const button = document.querySelector('.copy-button');
-const methods = document.querySelector('.install-methods');
-let resetCopy;
+const copyLabel = 'Copy command';
+const installCommands = {
+  npm: 'npm install -g moah-ai',
+  pnpm: 'pnpm add -g moah-ai',
+  bun: 'bun add -g moah-ai',
+  powershell: 'irm https://francescoopiccolo.github.io/moah-website/install.ps1 | iex',
+  curl: 'curl -fsSL https://francescoopiccolo.github.io/moah-website/install.sh | sh',
+};
 
-function clearCopyFeedback() {
-  window.clearTimeout(resetCopy);
-  button.querySelector('span').textContent = 'COPY';
-  button.classList.remove('is-copied');
-  document.querySelector('.copy-status').textContent = '';
-  document.querySelector('.copy-status').classList.remove('is-error');
-}
-
-if (button && methods) {
-  methods.hidden = false;
-  methods.addEventListener('click', event => {
-    const method = event.target.closest('button[data-command]');
-    if (!method || !methods.contains(method)) return;
-    clearCopyFeedback();
-    for (const option of methods.querySelectorAll('button')) {
-      option.setAttribute('aria-pressed', String(option === method));
+async function copyText(text) {
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const previousFocus = document.activeElement;
+    const field = document.createElement('textarea');
+    field.value = text;
+    field.readOnly = true;
+    field.className = 'clipboard-fallback';
+    document.body.append(field);
+    try {
+      field.select();
+      if (!document.execCommand('copy')) throw new Error('Clipboard unavailable');
+    } finally {
+      field.remove();
+      previousFocus?.focus({ preventScroll: true });
     }
-    document.querySelector('#install-code').textContent = method.dataset.command;
-    button.dataset.copy = method.dataset.command;
-    button.setAttribute('aria-label', `Copy ${method.dataset.method} install command`);
-  });
+  }
 }
 
-if (button) {
-  button.addEventListener('click', async () => {
-    const text = button.dataset.copy;
-    const status = document.querySelector('.copy-status');
-    clearCopyFeedback();
+for (const block of document.querySelectorAll('[data-install]')) {
+  const code = block.querySelector('[data-install-code]');
+  const copyButton = block.querySelector('[data-copy-button]');
+  const label = copyButton.querySelector('span');
+  const status = block.querySelector('[data-copy-status]');
+  const options = block.querySelector('[data-install-options]');
+  let resetTimer;
+  let copyRequest = 0;
+
+  function clearFeedback() {
+    window.clearTimeout(resetTimer);
+    label.textContent = copyLabel;
+    copyButton.classList.remove('is-copied');
+    status.textContent = '';
+    status.classList.remove('is-error');
+  }
+
+  copyButton.hidden = false;
+  const methods = options.querySelectorAll('[data-method]');
+  options.hidden = false;
+  options.addEventListener('click', event => {
+    const selected = event.target.closest('[data-method]');
+    if (!selected) return;
+
+    copyRequest += 1;
+    clearFeedback();
+    for (const method of methods) {
+      method.setAttribute('aria-pressed', String(method === selected));
+    }
+    code.textContent = installCommands[selected.dataset.method];
+    status.textContent = selected.textContent + ' command selected.';
+  });
+
+  copyButton.addEventListener('click', async () => {
+    const request = ++copyRequest;
+    clearFeedback();
 
     try {
-      await navigator.clipboard.writeText(text);
+      await copyText(code.textContent);
     } catch {
-      const previousFocus = document.activeElement;
-      const field = document.createElement('textarea');
-      let copied = false;
-      try {
-        field.value = text;
-        field.setAttribute('readonly', '');
-        field.style.position = 'fixed';
-        field.style.opacity = '0';
-        document.body.appendChild(field);
-        field.select();
-        copied = document.execCommand('copy');
-      } catch {
-        copied = false;
-      } finally {
-        field.remove();
-        previousFocus?.focus();
-      }
-      if (!copied) {
-        status.textContent = 'Copy failed. Select the command and copy it manually.';
-        status.classList.add('is-error');
-        button.querySelector('span').textContent = 'RETRY';
-        return;
-      }
+      if (request !== copyRequest) return;
+      status.textContent = 'Could not copy. Select the command and copy it manually.';
+      status.classList.add('is-error');
+      return;
     }
 
-    // A method may have changed while the clipboard permission dialog was open.
-    if (button.dataset.copy !== text) return;
-    button.querySelector('span').textContent = 'COPIED';
-    button.classList.add('is-copied');
+    if (request !== copyRequest) return;
+    label.textContent = 'Copied!';
+    copyButton.classList.add('is-copied');
     status.textContent = 'Install command copied.';
-
-    resetCopy = window.setTimeout(clearCopyFeedback, 1800);
+    resetTimer = window.setTimeout(clearFeedback, 2000);
   });
 }

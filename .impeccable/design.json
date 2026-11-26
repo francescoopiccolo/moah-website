@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-22T17:33:44.429Z",
+  "title": "Design System: MoAH",
+  "extensions": {
+    "colorMeta": {
+      "tomato": {
+        "role": "primary",
+        "displayName": "Tomato Red",
+        "tonalRamp": [
+          "oklch(15% 0.150 31.8)",
+          "oklch(26% 0.150 31.8)",
+          "oklch(38% 0.150 31.8)",
+          "oklch(49% 0.150 31.8)",
+          "oklch(61% 0.150 31.8)",
+          "oklch(72% 0.150 31.8)",
+          "oklch(84% 0.150 31.8)",
+          "oklch(95% 0.150 31.8)"
+        ]
+      },
+      "tomato-hover": {
+        "role": "primary",
+        "displayName": "Deep Tomato",
+        "tonalRamp": [
+          "oklch(15% 0.132 31.3)",
+          "oklch(26% 0.132 31.3)",
+          "oklch(38% 0.132 31.3)",
+          "oklch(49% 0.132 31.3)",
+          "oklch(61% 0.132 31.3)",
+          "oklch(72% 0.132 31.3)",
+          "oklch(84% 0.132 31.3)",
+          "oklch(95% 0.132 31.3)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Cream Paper",
+        "tonalRamp": [
+          "oklch(15% 0.018 86.1)",
+          "oklch(26% 0.018 86.1)",
+          "oklch(38% 0.018 86.1)",
+          "oklch(49% 0.018 86.1)",
+          "oklch(61% 0.018 86.1)",
+          "oklch(72% 0.018 86.1)",
+          "oklch(84% 0.018 86.1)",
+          "oklch(95% 0.018 86.1)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Espresso Ink",
+        "tonalRamp": [
+          "oklch(15% 0.023 69.5)",
+          "oklch(26% 0.023 69.5)",
+          "oklch(38% 0.023 69.5)",
+          "oklch(49% 0.023 69.5)",
+          "oklch(61% 0.023 69.5)",
+          "oklch(72% 0.023 69.5)",
+          "oklch(84% 0.023 69.5)",
+          "oklch(95% 0.023 69.5)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted Brown",
+        "tonalRamp": [
+          "oklch(15% 0.035 60.0)",
+          "oklch(26% 0.035 60.0)",
+          "oklch(38% 0.035 60.0)",
+          "oklch(49% 0.035 60.0)",
+          "oklch(61% 0.035 60.0)",
+          "oklch(72% 0.035 60.0)",
+          "oklch(84% 0.035 60.0)",
+          "oklch(95% 0.035 60.0)"
+        ]
+      },
+      "crust": {
+        "role": "neutral",
+        "displayName": "Crust",
+        "tonalRamp": [
+          "oklch(15% 0.041 78.1)",
+          "oklch(26% 0.041 78.1)",
+          "oklch(38% 0.041 78.1)",
+          "oklch(49% 0.041 78.1)",
+          "oklch(61% 0.041 78.1)",
+          "oklch(72% 0.041 78.1)",
+          "oklch(84% 0.041 78.1)",
+          "oklch(95% 0.041 78.1)"
+        ]
+      },
+      "filling": {
+        "role": "neutral",
+        "displayName": "Filling",
+        "tonalRamp": [
+          "oklch(15% 0.030 80.7)",
+          "oklch(26% 0.030 80.7)",
+          "oklch(38% 0.030 80.7)",
+          "oklch(49% 0.030 80.7)",
+          "oklch(61% 0.030 80.7)",
+          "oklch(72% 0.030 80.7)",
+          "oklch(84% 0.030 80.7)",
+          "oklch(95% 0.030 80.7)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Tan Rule",
+        "tonalRamp": [
+          "oklch(15% 0.045 73.8)",
+          "oklch(26% 0.045 73.8)",
+          "oklch(38% 0.045 73.8)",
+          "oklch(49% 0.045 73.8)",
+          "oklch(61% 0.045 73.8)",
+          "oklch(72% 0.045 73.8)",
+          "oklch(84% 0.045 73.8)",
+          "oklch(95% 0.045 73.8)"
+        ]
+      },
+      "cream-white": {
+        "role": "neutral",
+        "displayName": "Cream White",
+        "tonalRamp": [
+          "oklch(15% 0.015 80.7)",
+          "oklch(26% 0.015 80.7)",
+          "oklch(38% 0.015 80.7)",
+          "oklch(49% 0.015 80.7)",
+          "oklch(61% 0.015 80.7)",
+          "oklch(72% 0.015 80.7)",
+          "oklch(84% 0.015 80.7)",
+          "oklch(95% 0.015 80.7)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero headline."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section headlines."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "Illustration caption."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Reading text."
+      },
+      "nav-label": {
+        "displayName": "Navigation Label",
+        "purpose": "Header and footer navigation."
+      },
+      "command": {
+        "displayName": "Command",
+        "purpose": "Literal commands in the install tray."
+      }
+    },
+    "motion": [
+      {
+        "name": "copy-background",
+        "value": "180ms ease-out",
+        "purpose": "Color change on the copy control."
+      },
+      {
+        "name": "anchor-scroll",
+        "value": "smooth",
+        "purpose": "In-page navigation, reset to auto with reduced motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "tighter-columns",
+        "value": "940px"
+      },
+      {
+        "name": "single-column",
+        "value": "720px"
+      },
+      {
+        "name": "simplified-install-control",
+        "value": "470px"
+      },
+      {
+        "name": "compact-gutters",
+        "value": "380px"
+      },
+      {
+        "name": "stacked-install-tray",
+        "value": "360px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Copy Command",
+      "kind": "button",
+      "refersTo": "button-copy",
+      "description": "Solid tomato action paired with an install command.",
+      "html": "<button type=\"button\" class=\"ds-copy\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/></svg><span>Copy command</span></button>",
+      "css": ".ds-copy { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 0.43rem; min-height: 2.65rem; padding: 0.5rem 0.68rem; border: 0; border-radius: 0.51rem; background: var(--tomato, #a43523); color: #fff9ef; font: 800 0.79rem/1.65 var(--body, Manrope, system-ui, sans-serif); cursor: pointer; transition: background-color 180ms ease-out; } .ds-copy:hover { background: var(--tomato-hover, #862719); } .ds-copy:focus-visible { outline: 2px solid var(--tomato, #a43523); outline-offset: 4px; } .ds-copy.ds-copied { background: #385431; } .ds-copy svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; } @media (prefers-reduced-motion: reduce) { .ds-copy { transition: none; } }"
+    },
+    {
+      "name": "Install Navigation",
+      "kind": "nav",
+      "refersTo": "link-install",
+      "description": "Text links and a single outlined install action.",
+      "html": "<nav aria-label=\"Main navigation\" class=\"ds-nav\"><a href=\"#how-it-works\">How it works</a><a href=\"#benchmark\">Benchmark</a><a class=\"ds-nav-install\" href=\"#install\">Install</a></nav>",
+      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: clamp(1rem, 3vw, 2.2rem); color: var(--ink, #292016); font: 750 0.9rem/1.65 var(--body, Manrope, system-ui, sans-serif); } .ds-nav a { color: inherit; text-decoration: none; text-underline-offset: 0.24em; } .ds-nav a:not(.ds-nav-install):hover { color: var(--tomato, #a43523); text-decoration: underline; } .ds-nav a:focus-visible { outline: 2px solid var(--tomato, #a43523); outline-offset: 4px; } .ds-nav a.ds-nav-install { padding: 0.52rem 0.92rem; border: 1px solid var(--tomato, #a43523); border-radius: 999px; color: var(--tomato, #a43523); } .ds-nav-install:hover { background: var(--filling, #f6ead6); } @media (max-width: 720px) { .ds-nav { justify-content: space-between; gap: 0.35rem 0.65rem; } .ds-nav a { display: inline-block; padding-block: 0.3rem; } .ds-nav a.ds-nav-install { padding: 0.3rem 0.66rem; } } @media (max-width: 380px) { .ds-nav { font-size: 0.82rem; } }"
+    },
+    {
+      "name": "Command Tray",
+      "kind": "custom",
+      "refersTo": "command-tray",
+      "description": "A lightly ruled tray pairs a wrapping command with its copy action.",
+      "html": "<div class=\"ds-command\"><code>npm install -g moah-ai</code><button type=\"button\" class=\"ds-copy\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/></svg><span>Copy command</span></button></div>",
+      "css": ".ds-command { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; max-width: 31rem; min-height: 3.45rem; padding: 0.34rem 0.37rem 0.34rem 0.92rem; border: 1px solid #ceb596; border-radius: 0.78rem; background: #fffbf1; color: var(--ink, #292016); text-align: left; } .ds-command code { min-width: 0; overflow-wrap: anywhere; font: clamp(0.79rem, 1.35vw, 0.98rem)/1.45 var(--mono, ui-monospace, Consolas, monospace); } .ds-copy { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 0.43rem; min-height: 2.65rem; padding: 0.5rem 0.68rem; border: 0; border-radius: 0.51rem; background: var(--tomato, #a43523); color: #fff9ef; font: 800 0.79rem/1.65 var(--body, Manrope, system-ui, sans-serif); cursor: pointer; transition: background-color 180ms ease-out; } .ds-copy:hover { background: var(--tomato-hover, #862719); } .ds-copy:focus-visible { outline: 2px solid var(--tomato, #a43523); outline-offset: 4px; } .ds-copy.ds-copied { background: #385431; } .ds-copy svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; } @media (prefers-reduced-motion: reduce) { .ds-copy { transition: none; } }"
+    },
+    {
+      "name": "Install Panel",
+      "kind": "card",
+      "refersTo": "install-panel",
+      "description": "A warm panel centers the action and keeps the command left-aligned.",
+      "html": "<section class=\"ds-install-panel\"><h2>Try it on your next task.</h2><p>Install MoAH, open your project folder, and run <code>moah</code>.</p><div class=\"ds-command\"><code>npm install -g moah-ai</code><button type=\"button\" class=\"ds-copy\"><svg aria-hidden=\"true\" viewBox=\"0 0 24 24\"><rect x=\"8\" y=\"8\" width=\"12\" height=\"12\" rx=\"2\"/><path d=\"M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2\"/></svg><span>Copy command</span></button></div></section>",
+      "css": ".ds-install-panel { padding: clamp(2rem, 5vw, 3.5rem); border: 1px solid var(--line, #d9c3a7); border-radius: 1rem; background: var(--crust, #f1dfc4); color: var(--ink, #292016); text-align: center; } .ds-install-panel h2 { margin: 0; font: 700 clamp(2.45rem, 4.2vw, 4rem)/1.04 var(--display, Fraunces, Georgia, serif); letter-spacing: -0.035em; text-wrap: balance; } .ds-install-panel p { max-width: 53ch; margin: 0.9rem auto 0; color: var(--muted, #624f40); font: 400 1rem/1.65 var(--body, Manrope, system-ui, sans-serif); } .ds-install-panel .ds-command { margin: 1.5rem auto 0; } .ds-command { display: flex; align-items: center; justify-content: space-between; gap: 0.8rem; max-width: 31rem; min-height: 3.45rem; padding: 0.34rem 0.37rem 0.34rem 0.92rem; border: 1px solid #ceb596; border-radius: 0.78rem; background: #fffbf1; color: var(--ink, #292016); text-align: left; } .ds-command code { min-width: 0; overflow-wrap: anywhere; font: clamp(0.79rem, 1.35vw, 0.98rem)/1.45 var(--mono, ui-monospace, Consolas, monospace); } .ds-copy { display: inline-flex; flex: 0 0 auto; align-items: center; justify-content: center; gap: 0.43rem; min-height: 2.65rem; padding: 0.5rem 0.68rem; border: 0; border-radius: 0.51rem; background: var(--tomato, #a43523); color: #fff9ef; font: 800 0.79rem/1.65 var(--body, Manrope, system-ui, sans-serif); cursor: pointer; transition: background-color 180ms ease-out; } .ds-copy:hover { background: var(--tomato-hover, #862719); } .ds-copy:focus-visible { outline: 2px solid var(--tomato, #a43523); outline-offset: 4px; } .ds-copy.ds-copied { background: #385431; } .ds-copy svg { width: 1rem; height: 1rem; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; } @media (prefers-reduced-motion: reduce) { .ds-copy { transition: none; } } @media (max-width: 470px) { .ds-install-panel { padding-inline: 1.125rem; } .ds-install-panel .ds-command { padding-inline-start: 0.66rem; } .ds-install-panel .ds-copy { padding-inline: 0.5rem; } .ds-install-panel .ds-copy svg { display: none; } } @media (max-width: 380px) { .ds-install-panel { padding-inline: 0.9rem; } } @media (max-width: 360px) { .ds-install-panel .ds-command { display: grid; justify-content: stretch; gap: 0.4rem; padding: 0.45rem; } .ds-install-panel .ds-command code { padding: 0.12rem 0.2rem; } }"
+    },
+    {
+      "name": "Install Method Options",
+      "kind": "chip",
+      "refersTo": "method-option",
+      "description": "The current method is a filled tomato pill.",
+      "html": "<div role=\"group\" aria-label=\"Installation method\" class=\"ds-methods\"><button type=\"button\" aria-pressed=\"true\" class=\"ds-method\">npm</button><button type=\"button\" aria-pressed=\"false\" class=\"ds-method\">pnpm</button><button type=\"button\" aria-pressed=\"false\" class=\"ds-method\">Bun</button></div>",
+      "css": ".ds-methods { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.4rem; } .ds-method { padding: 0.36rem 0.68rem; border: 1px solid #a88568; border-radius: 999px; background: transparent; color: var(--ink, #292016); font: 750 0.83rem/1.65 var(--body, Manrope, system-ui, sans-serif); cursor: pointer; } .ds-method:hover { background: var(--paper, #fcf6e9); } .ds-method[aria-pressed=\"true\"] { border-color: var(--tomato, #a43523); background: var(--tomato, #a43523); color: #fff9ef; } .ds-method:focus-visible { outline: 2px solid var(--tomato, #a43523); outline-offset: 4px; }"
+    },
+    {
+      "name": "Benchmark Table",
+      "kind": "custom",
+      "description": "Fine horizontal rules and tabular numbers support column comparisons.",
+      "html": "<table class=\"ds-benchmark\" aria-label=\"Pre-optimization token benchmark\"><thead><tr><th scope=\"col\">Metric</th><th scope=\"col\" class=\"ds-highlight\">MoAH</th><th scope=\"col\">OpenCode</th></tr></thead><tbody><tr><th scope=\"row\">Fresh input tokens</th><td class=\"ds-highlight\">2,266</td><td>5,726</td></tr><tr><th scope=\"row\">Processed tokens</th><td class=\"ds-highlight\">6,577</td><td>35,237</td></tr></tbody></table>",
+      "css": ".ds-benchmark { width: 100%; border-collapse: collapse; color: var(--muted, #624f40); font: 400 clamp(0.8rem, 1.4vw, 1rem)/1.65 var(--body, Manrope, system-ui, sans-serif); font-variant-numeric: tabular-nums; } .ds-benchmark th, .ds-benchmark td { padding: 0.85rem clamp(0.38rem, 1.2vw, 0.85rem); border-bottom: 1px solid var(--line, #d9c3a7); text-align: right; } .ds-benchmark th { color: var(--ink, #292016); font-weight: 750; } .ds-benchmark th:first-child { padding-inline-start: 0.35rem; text-align: left; } .ds-benchmark thead th { border-top: 1px solid var(--line, #d9c3a7); } .ds-benchmark .ds-highlight { background: #f4ddbf; color: var(--ink, #292016); font-weight: 800; } @media (max-width: 380px) { .ds-benchmark th, .ds-benchmark td { padding-inline: 0.35rem; } }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Food Magazine",
+    "overview": "A generous editorial spread pairs bold serif headlines with warm illustrations of the chef and the rat. Cream stock, espresso ink, and tomato red give the page the texture of a food magazine.\n\nReadable prose, a ruled comparison table, and an install command give the story a practical rhythm. Each gets a distinct visual treatment within the same palette.",
+    "keyCharacteristics": [
+      "Cream paper and tomato-red editorial accents",
+      "Fraunces headlines, Manrope reading text, and monospace commands",
+      "Spacious two-column spreads that stack in reading order",
+      "Fine rules and tonal fills for structure"
+    ],
+    "rules": [
+      {
+        "name": "The Tomato Rule",
+        "body": "Use tomato red for a phrase within a headline and for interaction cues.",
+        "section": "colors"
+      }
+    ],
+    "dos": [
+      "Do use warm paper tones and fine rules to distinguish adjacent surfaces.",
+      "Do let the command wrap inside its tray and keep keyboard focus visible."
+    ],
+    "donts": [
+      "Don't use filled pills for ordinary navigation links.",
+      "Don't add shadows to the flat panels and control surfaces."
+    ]
+  }
+}
